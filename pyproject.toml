@@ -9,3 +9,8 @@ dependencies = [
     "pillow>=10.0",
     "pillow-heif>=0.13",
 ]
+
+[dependency-groups]
+dev = [
+    "pypandoc>=1.17",
+]
