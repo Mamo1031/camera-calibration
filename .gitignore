@@ -1,0 +1,64 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data / outputs
+*.npy
+*.npz
+*.pkl
+*.h5
+*.hdf5
+data/
+output/
+outputs/
+results/
+
+# Images (calibration inputs/outputs)
+input/
+*.heic
+*.HEIC
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.tif
+
+# Allow figures used in the report
+!figures/
+!figures/*.jpg
+
+# Calibration artifacts
+*.xml
+*.yaml
+*.yml
+calib_*.json
+
+# PDF
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude Code
+.claude/
+CLAUDE.md
