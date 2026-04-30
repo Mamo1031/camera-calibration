@@ -42,9 +42,10 @@ input/
 *.tiff
 *.tif
 
-# Allow figures used in the report
-!figures/
-!figures/*.jpg
+# Report generation
+make_pdf.py
+figures/
+*.deb
 
 # Calibration artifacts
 *.xml
